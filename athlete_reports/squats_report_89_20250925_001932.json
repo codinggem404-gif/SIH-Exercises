@@ -1,0 +1,40 @@
+{
+  "test_metadata": {
+    "session_id": "ec09f594-1491-4461-bad7-f052aa647b6b",
+    "athlete_profile": {
+      "athlete_id": "89",
+      "name": "Siddhesh",
+      "age": 9,
+      "gender": "M",
+      "weight_kg": 65.0,
+      "height_cm": 175.0,
+      "sport_category": "Footballer",
+      "test_date": "2025-09-25",
+      "tester_id": "7",
+      "facility": "Mobile App"
+    },
+    "exercise_type": "squats",
+    "test_date": "2025-09-25T00:19:32.938532",
+    "test_duration_minutes": 1.05963054895401,
+    "emergency_stop": false
+  },
+  "performance_results": {
+    "squats": {
+      "total_count": 0,
+      "valid_reps": 0,
+      "invalid_reps": 0,
+      "average_form_score": 0.0,
+      "best_form_score": 0.0,
+      "worst_form_score": 100.0,
+      "total_duration": 0.0,
+      "average_rep_time": 0.0,
+      "calories_burned": 0.0,
+      "power_output": 0.0,
+      "consistency_score": 0.0
+    }
+  },
+  "official_certification": {
+    "certified_by": "Government Testing System v3.0",
+    "certification_hash": "aabd908c4a0a39413e3bd496ec95cf6bba44d9a48960b82972877e03cdc0f630"
+  }
+}

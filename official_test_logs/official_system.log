@@ -1,0 +1,439 @@
+2025-09-25 00:07:57,457 - INFO - [OFFICIAL] MEDIAPIPE INITIALIZATION - SUCCESS
+2025-09-25 00:09:46,891 - INFO - [OFFICIAL] MEDIAPIPE INITIALIZATION - SUCCESS
+2025-09-25 00:13:41,261 - INFO - [OFFICIAL] MEDIAPIPE INITIALIZATION - SUCCESS
+2025-09-25 00:14:07,797 - INFO - [OFFICIAL] MEDIAPIPE INITIALIZATION - SUCCESS
+2025-09-25 00:14:45,011 - INFO - [OFFICIAL] MEDIAPIPE INITIALIZATION - SUCCESS
+2025-09-25 00:15:19,723 - ERROR - [OFFICIAL] SYSTEM ERROR: SpecializedExerciseSystem.__init__() takes 2 positional arguments but 3 were given
+2025-09-25 00:17:32,004 - INFO - [OFFICIAL] MEDIAPIPE INITIALIZATION - SUCCESS
+2025-09-25 00:17:57,798 - INFO - [OFFICIAL] MEDIAPIPE INITIALIZATION - SUCCESS
+2025-09-25 00:18:22,764 - INFO - [OFFICIAL] SYSTEM CHECK - MediaPipe: 0.10.21, OpenCV: 4.8.0
+2025-09-25 00:18:24,350 - INFO - [OFFICIAL] SYSTEM INTEGRITY - PASSED
+2025-09-25 00:18:24,351 - INFO - [OFFICIAL] STARTING SQUAT TEST - Athlete: Siddhesh
+2025-09-25 00:18:29,360 - INFO - [OFFICIAL] CAMERA INITIALIZED - 1920x1080
+2025-09-25 00:18:29,360 - INFO - [OFFICIAL] SQUAT LOGGING INITIALIZED: official_test_logs\squats_test_89_20250925_001829.csv
+2025-09-25 00:19:29,393 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:19:29,453 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:19:29,558 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:19:29,618 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:19:29,681 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:19:29,741 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:19:29,801 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:19:29,860 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:19:29,956 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:19:30,014 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:19:30,081 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:19:30,140 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:19:30,200 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:19:30,260 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:19:30,356 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:19:30,416 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:19:30,476 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:19:30,535 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:19:30,597 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:19:30,655 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:19:30,756 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:19:30,817 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:19:30,880 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:19:30,939 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:19:30,998 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:19:31,058 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:19:31,161 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:19:31,222 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:19:31,283 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:19:31,343 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:19:31,407 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:19:31,468 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:19:31,556 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:19:31,616 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:19:31,678 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:19:31,738 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:19:31,801 - INFO - [OFFICIAL] Generating interim SQUAT report...
+2025-09-25 00:19:31,803 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:19:31,861 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:19:31,955 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:19:32,013 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:19:32,072 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:19:32,132 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:19:32,194 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:19:32,252 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:19:32,356 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:19:32,414 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:19:32,475 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:19:32,534 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:19:32,593 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:19:32,653 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:19:32,757 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:19:32,816 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:19:32,877 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:19:32,938 - INFO - [OFFICIAL] FINAL SQUAT REPORT: athlete_reports\squats_report_89_20250925_001932.json
+2025-09-25 00:19:33,246 - INFO - [OFFICIAL] SQUAT TEST SESSION ENDED
+2025-09-25 00:20:03,430 - INFO - [OFFICIAL] MEDIAPIPE INITIALIZATION - SUCCESS
+2025-09-25 00:20:38,477 - INFO - [OFFICIAL] SYSTEM CHECK - MediaPipe: 0.10.21, OpenCV: 4.8.0
+2025-09-25 00:20:40,145 - INFO - [OFFICIAL] SYSTEM INTEGRITY - PASSED
+2025-09-25 00:20:40,145 - INFO - [OFFICIAL] STARTING PUSHUP TEST - Athlete: Siddhesh Chaudhari
+2025-09-25 00:20:45,462 - INFO - [OFFICIAL] CAMERA INITIALIZED - 1920x1080
+2025-09-25 00:20:45,466 - INFO - [OFFICIAL] PUSHUP LOGGING INITIALIZED: official_test_logs\pushups_test_7_20250925_002045.csv
+2025-09-25 00:20:54,576 - WARNING - [OFFICIAL] INVALID PUSHUP - Form Score: 57.4% (Below 70.0%)
+2025-09-25 00:21:18,510 - WARNING - [OFFICIAL] INVALID PUSHUP - Form Score: 0.0% (Below 70.0%)
+2025-09-25 00:21:20,532 - WARNING - [OFFICIAL] INVALID PUSHUP - Form Score: 0.0% (Below 70.0%)
+2025-09-25 00:21:29,237 - WARNING - [OFFICIAL] INVALID PUSHUP - Form Score: 59.0% (Below 70.0%)
+2025-09-25 00:21:32,189 - WARNING - [OFFICIAL] INVALID PUSHUP - Form Score: 58.4% (Below 70.0%)
+2025-09-25 00:21:35,108 - INFO - [OFFICIAL] FINAL PUSHUP REPORT: athlete_reports\pushups_report_7_20250925_002135.json
+2025-09-25 00:21:35,419 - INFO - [OFFICIAL] PUSHUP TEST SESSION ENDED
+2025-09-25 00:21:51,860 - INFO - [OFFICIAL] MEDIAPIPE INITIALIZATION - SUCCESS
+2025-09-25 00:22:02,359 - INFO - [OFFICIAL] SYSTEM CHECK - MediaPipe: 0.10.21, OpenCV: 4.8.0
+2025-09-25 00:22:03,876 - INFO - [OFFICIAL] SYSTEM INTEGRITY - PASSED
+2025-09-25 00:22:03,876 - INFO - [OFFICIAL] STARTING SQUAT TEST - Athlete: Test Athlete
+2025-09-25 00:22:09,013 - INFO - [OFFICIAL] CAMERA INITIALIZED - 1920x1080
+2025-09-25 00:22:09,013 - INFO - [OFFICIAL] SQUAT LOGGING INITIALIZED: official_test_logs\squats_test_ATH_1758739920_20250925_002209.csv
+2025-09-25 00:22:09,562 - INFO - [OFFICIAL] SQUAT DEBUG - Angle: 180.0°, State: up, Form: 0.0%, Visibility: 0.00
+2025-09-25 00:22:11,596 - INFO - [OFFICIAL] SQUAT DEBUG - Angle: 180.0°, State: up, Form: 0.0%, Visibility: 0.00
+2025-09-25 00:22:12,938 - INFO - [OFFICIAL] SQUAT DOWN detected - Angle: 0.0°, Form: 0.0%
+2025-09-25 00:22:13,244 - WARNING - [OFFICIAL] INVALID SQUAT - Form Score: 0.0% (Below 60.0%)
+2025-09-25 00:22:13,586 - INFO - [OFFICIAL] SQUAT DOWN detected - Angle: 0.0°, Form: 0.0%
+2025-09-25 00:22:13,648 - INFO - [OFFICIAL] SQUAT DEBUG - Angle: 0.0°, State: down, Form: 0.0%, Visibility: 0.00
+2025-09-25 00:22:14,041 - WARNING - [OFFICIAL] INVALID SQUAT - Form Score: 0.0% (Below 60.0%)
+2025-09-25 00:22:14,381 - INFO - [OFFICIAL] SQUAT DOWN detected - Angle: 0.0°, Form: 0.0%
+2025-09-25 00:22:15,737 - INFO - [OFFICIAL] SQUAT DEBUG - Angle: 0.0°, State: down, Form: 0.0%, Visibility: 0.01
+2025-09-25 00:22:17,741 - INFO - [OFFICIAL] SQUAT DEBUG - Angle: 0.0°, State: down, Form: 0.0%, Visibility: 0.00
+2025-09-25 00:22:18,966 - WARNING - [OFFICIAL] INVALID SQUAT - Form Score: 0.0% (Below 60.0%)
+2025-09-25 00:22:19,777 - INFO - [OFFICIAL] SQUAT DEBUG - Angle: 180.0°, State: up, Form: 0.0%, Visibility: 0.00
+2025-09-25 00:22:20,852 - INFO - [OFFICIAL] SQUAT DOWN detected - Angle: 0.0°, Form: 0.0%
+2025-09-25 00:22:21,165 - WARNING - [OFFICIAL] INVALID SQUAT - Form Score: 0.0% (Below 60.0%)
+2025-09-25 00:22:21,811 - INFO - [OFFICIAL] SQUAT DEBUG - Angle: 180.0°, State: up, Form: 0.0%, Visibility: 0.00
+2025-09-25 00:22:23,068 - INFO - [OFFICIAL] SQUAT DOWN detected - Angle: 0.0°, Form: 0.0%
+2025-09-25 00:22:23,394 - WARNING - [OFFICIAL] INVALID SQUAT - Form Score: 0.0% (Below 60.0%)
+2025-09-25 00:22:23,724 - INFO - [OFFICIAL] SQUAT DOWN detected - Angle: 0.0°, Form: 0.0%
+2025-09-25 00:22:23,849 - INFO - [OFFICIAL] SQUAT DEBUG - Angle: 0.0°, State: down, Form: 0.0%, Visibility: 0.00
+2025-09-25 00:22:24,557 - WARNING - [OFFICIAL] INVALID SQUAT - Form Score: 0.0% (Below 60.0%)
+2025-09-25 00:22:24,891 - INFO - [OFFICIAL] SQUAT DOWN detected - Angle: 0.0°, Form: 0.0%
+2025-09-25 00:22:25,873 - INFO - [OFFICIAL] SQUAT DEBUG - Angle: 97.8°, State: down, Form: 0.0%, Visibility: 0.00
+2025-09-25 00:22:27,629 - WARNING - [OFFICIAL] INVALID SQUAT - Form Score: 0.0% (Below 60.0%)
+2025-09-25 00:22:27,881 - INFO - [OFFICIAL] SQUAT DEBUG - Angle: 180.0°, State: up, Form: 0.0%, Visibility: 0.01
+2025-09-25 00:22:28,423 - INFO - [OFFICIAL] SQUAT DOWN detected - Angle: 0.0°, Form: 0.0%
+2025-09-25 00:22:28,825 - WARNING - [OFFICIAL] INVALID SQUAT - Form Score: 0.0% (Below 60.0%)
+2025-09-25 00:22:29,970 - INFO - [OFFICIAL] SQUAT DEBUG - Angle: 180.0°, State: up, Form: 0.0%, Visibility: 0.01
+2025-09-25 00:22:30,036 - INFO - [OFFICIAL] SQUAT DOWN detected - Angle: 0.0°, Form: 0.0%
+2025-09-25 00:22:30,949 - WARNING - [OFFICIAL] INVALID SQUAT - Form Score: 0.0% (Below 60.0%)
+2025-09-25 00:22:31,632 - INFO - [OFFICIAL] SQUAT DOWN detected - Angle: 0.0°, Form: 0.0%
+2025-09-25 00:22:31,964 - WARNING - [OFFICIAL] INVALID SQUAT - Form Score: 0.0% (Below 60.0%)
+2025-09-25 00:22:32,027 - INFO - [OFFICIAL] SQUAT DEBUG - Angle: 180.0°, State: up, Form: 0.0%, Visibility: 0.01
+2025-09-25 00:22:32,275 - INFO - [OFFICIAL] SQUAT DOWN detected - Angle: 0.0°, Form: 0.0%
+2025-09-25 00:22:32,613 - WARNING - [OFFICIAL] INVALID SQUAT - Form Score: 0.0% (Below 60.0%)
+2025-09-25 00:22:33,015 - INFO - [OFFICIAL] SQUAT DOWN detected - Angle: 0.0°, Form: 0.0%
+2025-09-25 00:22:34,030 - INFO - [OFFICIAL] SQUAT DEBUG - Angle: 0.0°, State: down, Form: 0.0%, Visibility: 0.01
+2025-09-25 00:22:34,282 - WARNING - [OFFICIAL] INVALID SQUAT - Form Score: 0.0% (Below 60.0%)
+2025-09-25 00:22:34,611 - INFO - [OFFICIAL] SQUAT DOWN detected - Angle: 0.0°, Form: 0.0%
+2025-09-25 00:22:36,042 - INFO - [OFFICIAL] SQUAT DEBUG - Angle: 0.0°, State: down, Form: 0.0%, Visibility: 0.00
+2025-09-25 00:22:36,231 - WARNING - [OFFICIAL] INVALID SQUAT - Form Score: 0.0% (Below 60.0%)
+2025-09-25 00:22:36,564 - INFO - [OFFICIAL] SQUAT DOWN detected - Angle: 0.0°, Form: 0.0%
+2025-09-25 00:22:37,705 - WARNING - [OFFICIAL] INVALID SQUAT - Form Score: 0.0% (Below 60.0%)
+2025-09-25 00:22:38,041 - INFO - [OFFICIAL] SQUAT DOWN detected - Angle: 0.0°, Form: 0.0%
+2025-09-25 00:22:38,105 - INFO - [OFFICIAL] SQUAT DEBUG - Angle: 0.0°, State: down, Form: 0.0%, Visibility: 0.00
+2025-09-25 00:22:40,107 - INFO - [OFFICIAL] SQUAT DEBUG - Angle: 0.0°, State: down, Form: 0.0%, Visibility: 0.00
+2025-09-25 00:22:40,377 - WARNING - [OFFICIAL] INVALID SQUAT - Form Score: 0.0% (Below 60.0%)
+2025-09-25 00:22:40,966 - INFO - [OFFICIAL] SQUAT DOWN detected - Angle: 0.0°, Form: 0.0%
+2025-09-25 00:22:42,168 - INFO - [OFFICIAL] SQUAT DEBUG - Angle: 0.0°, State: down, Form: 0.0%, Visibility: 0.00
+2025-09-25 00:22:42,688 - WARNING - [OFFICIAL] INVALID SQUAT - Form Score: 0.0% (Below 60.0%)
+2025-09-25 00:22:43,242 - INFO - [OFFICIAL] SQUAT DOWN detected - Angle: 0.0°, Form: 0.0%
+2025-09-25 00:22:44,106 - WARNING - [OFFICIAL] INVALID SQUAT - Form Score: 0.0% (Below 60.0%)
+2025-09-25 00:22:44,231 - INFO - [OFFICIAL] SQUAT DEBUG - Angle: 180.0°, State: up, Form: 0.0%, Visibility: 0.01
+2025-09-25 00:22:44,564 - INFO - [OFFICIAL] SQUAT DOWN detected - Angle: 0.0°, Form: 0.0%
+2025-09-25 00:22:46,248 - WARNING - [OFFICIAL] INVALID SQUAT - Form Score: 0.0% (Below 60.0%)
+2025-09-25 00:22:46,249 - INFO - [OFFICIAL] SQUAT DEBUG - Angle: 180.0°, State: up, Form: 0.0%, Visibility: 0.01
+2025-09-25 00:22:46,585 - INFO - [OFFICIAL] SQUAT DOWN detected - Angle: 0.0°, Form: 0.0%
+2025-09-25 00:22:46,932 - WARNING - [OFFICIAL] INVALID SQUAT - Form Score: 0.0% (Below 60.0%)
+2025-09-25 00:22:47,262 - INFO - [OFFICIAL] SQUAT DOWN detected - Angle: 0.0°, Form: 0.0%
+2025-09-25 00:22:48,099 - WARNING - [OFFICIAL] INVALID SQUAT - Form Score: 0.0% (Below 60.0%)
+2025-09-25 00:22:48,252 - INFO - [OFFICIAL] SQUAT DEBUG - Angle: 0.0°, State: up, Form: 0.0%, Visibility: 0.00
+2025-09-25 00:22:48,438 - INFO - [OFFICIAL] SQUAT DOWN detected - Angle: 0.0°, Form: 0.0%
+2025-09-25 00:22:50,312 - INFO - [OFFICIAL] SQUAT DEBUG - Angle: 44.5°, State: down, Form: 0.0%, Visibility: 0.02
+2025-09-25 00:22:52,327 - INFO - [OFFICIAL] SQUAT DEBUG - Angle: 16.1°, State: down, Form: 0.0%, Visibility: 0.01
+2025-09-25 00:22:53,655 - WARNING - [OFFICIAL] INVALID SQUAT - Form Score: 0.0% (Below 60.0%)
+2025-09-25 00:22:53,988 - INFO - [OFFICIAL] SQUAT DOWN detected - Angle: 0.0°, Form: 0.0%
+2025-09-25 00:22:54,327 - INFO - [OFFICIAL] SQUAT DEBUG - Angle: 0.0°, State: down, Form: 0.0%, Visibility: 0.00
+2025-09-25 00:22:55,897 - WARNING - [OFFICIAL] INVALID SQUAT - Form Score: 0.0% (Below 60.0%)
+2025-09-25 00:22:56,241 - INFO - [OFFICIAL] SQUAT DOWN detected - Angle: 0.0°, Form: 0.0%
+2025-09-25 00:22:56,393 - INFO - [OFFICIAL] SQUAT DEBUG - Angle: 0.0°, State: down, Form: 0.0%, Visibility: 0.00
+2025-09-25 00:22:57,199 - WARNING - [OFFICIAL] INVALID SQUAT - Form Score: 0.0% (Below 60.0%)
+2025-09-25 00:22:57,594 - INFO - [OFFICIAL] SQUAT DOWN detected - Angle: 0.0°, Form: 0.0%
+2025-09-25 00:22:58,453 - INFO - [OFFICIAL] SQUAT DEBUG - Angle: 0.0°, State: down, Form: 0.0%, Visibility: 0.00
+2025-09-25 00:22:59,118 - WARNING - [OFFICIAL] INVALID SQUAT - Form Score: 0.0% (Below 60.0%)
+2025-09-25 00:22:59,455 - INFO - [OFFICIAL] SQUAT DOWN detected - Angle: 0.0°, Form: 0.0%
+2025-09-25 00:23:00,135 - WARNING - [OFFICIAL] INVALID SQUAT - Form Score: 0.0% (Below 60.0%)
+2025-09-25 00:23:00,468 - INFO - [OFFICIAL] SQUAT DEBUG - Angle: 180.0°, State: up, Form: 0.0%, Visibility: 0.00
+2025-09-25 00:23:00,531 - INFO - [OFFICIAL] SQUAT DOWN detected - Angle: 0.0°, Form: 0.0%
+2025-09-25 00:23:01,210 - WARNING - [OFFICIAL] INVALID SQUAT - Form Score: 0.0% (Below 60.0%)
+2025-09-25 00:23:01,909 - INFO - [OFFICIAL] SQUAT DOWN detected - Angle: 0.0°, Form: 0.0%
+2025-09-25 00:23:02,249 - WARNING - [OFFICIAL] INVALID SQUAT - Form Score: 0.0% (Below 60.0%)
+2025-09-25 00:23:02,469 - INFO - [OFFICIAL] SQUAT DEBUG - Angle: 179.2°, State: up, Form: 0.0%, Visibility: 0.00
+2025-09-25 00:23:02,808 - INFO - [OFFICIAL] SQUAT DOWN detected - Angle: 0.0°, Form: 0.0%
+2025-09-25 00:23:03,207 - WARNING - [OFFICIAL] INVALID SQUAT - Form Score: 0.0% (Below 60.0%)
+2025-09-25 00:23:03,510 - INFO - [OFFICIAL] SQUAT DOWN detected - Angle: 0.0°, Form: 0.0%
+2025-09-25 00:23:04,014 - WARNING - [OFFICIAL] INVALID SQUAT - Form Score: 0.0% (Below 60.0%)
+2025-09-25 00:23:04,409 - INFO - [OFFICIAL] SQUAT DOWN detected - Angle: 0.0°, Form: 0.0%
+2025-09-25 00:23:04,530 - INFO - [OFFICIAL] SQUAT DEBUG - Angle: 180.0°, State: down, Form: 0.0%, Visibility: 0.00
+2025-09-25 00:23:05,527 - WARNING - [OFFICIAL] INVALID SQUAT - Form Score: 0.0% (Below 60.0%)
+2025-09-25 00:23:05,855 - INFO - [OFFICIAL] SQUAT DOWN detected - Angle: 0.0°, Form: 0.0%
+2025-09-25 00:23:06,310 - WARNING - [OFFICIAL] INVALID SQUAT - Form Score: 0.0% (Below 60.0%)
+2025-09-25 00:23:06,587 - INFO - [OFFICIAL] SQUAT DEBUG - Angle: 180.0°, State: up, Form: 0.0%, Visibility: 0.00
+2025-09-25 00:23:06,707 - INFO - [OFFICIAL] SQUAT DOWN detected - Angle: 0.0°, Form: 0.0%
+2025-09-25 00:23:07,903 - WARNING - [OFFICIAL] INVALID SQUAT - Form Score: 0.0% (Below 60.0%)
+2025-09-25 00:23:08,307 - INFO - [OFFICIAL] SQUAT DOWN detected - Angle: 0.0°, Form: 0.0%
+2025-09-25 00:23:08,587 - INFO - [OFFICIAL] SQUAT DEBUG - Angle: 180.0°, State: down, Form: 0.0%, Visibility: 0.02
+2025-09-25 00:23:08,647 - WARNING - [OFFICIAL] INVALID SQUAT - Form Score: 0.0% (Below 60.0%)
+2025-09-25 00:23:09,057 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:09,115 - INFO - [OFFICIAL] SQUAT DOWN detected - Angle: 0.0°, Form: 0.0%
+2025-09-25 00:23:09,118 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:09,212 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:09,271 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:09,355 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:09,415 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:09,475 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:09,535 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:09,610 - WARNING - [OFFICIAL] INVALID SQUAT - Form Score: 0.0% (Below 60.0%)
+2025-09-25 00:23:09,613 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:09,673 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:09,755 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:09,816 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:09,878 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:09,939 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:10,014 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:10,074 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:10,156 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:10,217 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:10,277 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:10,337 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:10,413 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:10,474 - INFO - [OFFICIAL] SQUAT DOWN detected - Angle: 0.0°, Form: 0.0%
+2025-09-25 00:23:10,477 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:10,558 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:10,618 - INFO - [OFFICIAL] SQUAT DEBUG - Angle: 0.0°, State: down, Form: 0.0%, Visibility: 0.01
+2025-09-25 00:23:10,623 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:10,689 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:10,756 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:10,834 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:10,900 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:10,960 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:11,083 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:11,145 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:11,208 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:11,272 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:11,338 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:11,401 - WARNING - [OFFICIAL] INVALID SQUAT - Form Score: 0.0% (Below 60.0%)
+2025-09-25 00:23:11,405 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:11,489 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:11,551 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:11,618 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:11,682 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:11,749 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:11,810 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:11,885 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:11,945 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:12,007 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:12,067 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:12,131 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:12,193 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:12,283 - INFO - [OFFICIAL] SQUAT DOWN detected - Angle: 0.0°, Form: 0.0%
+2025-09-25 00:23:12,286 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:12,347 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:12,409 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:12,469 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:12,538 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:12,599 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:12,679 - INFO - [OFFICIAL] SQUAT DEBUG - Angle: 0.0°, State: down, Form: 0.0%, Visibility: 0.01
+2025-09-25 00:23:12,683 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:12,743 - WARNING - [OFFICIAL] INVALID SQUAT - Form Score: 0.0% (Below 60.0%)
+2025-09-25 00:23:12,747 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:12,813 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:12,882 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:12,949 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:13,016 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:13,087 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:13,147 - INFO - [OFFICIAL] SQUAT DOWN detected - Angle: 0.0°, Form: 0.0%
+2025-09-25 00:23:13,151 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:13,216 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:13,275 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:13,341 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:13,404 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:13,483 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:13,542 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:13,605 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:13,664 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:13,722 - WARNING - [OFFICIAL] INVALID SQUAT - Form Score: 0.0% (Below 60.0%)
+2025-09-25 00:23:13,725 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:13,785 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:13,887 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:13,948 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:14,008 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:14,064 - INFO - [OFFICIAL] SQUAT DOWN detected - Angle: 0.0°, Form: 0.0%
+2025-09-25 00:23:14,068 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:14,131 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:14,191 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:14,290 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:14,350 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:14,411 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:14,471 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:14,532 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:14,593 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:14,698 - INFO - [OFFICIAL] SQUAT DEBUG - Angle: 0.0°, State: down, Form: 0.0%, Visibility: 0.00
+2025-09-25 00:23:14,701 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:14,760 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:14,822 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:14,878 - WARNING - [OFFICIAL] INVALID SQUAT - Form Score: 0.0% (Below 60.0%)
+2025-09-25 00:23:14,882 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:14,944 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:15,003 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:15,099 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:15,161 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:15,220 - INFO - [OFFICIAL] SQUAT DOWN detected - Angle: 0.0°, Form: 0.0%
+2025-09-25 00:23:15,224 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:15,284 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:15,345 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:15,406 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:15,501 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:15,562 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:15,624 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:15,686 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:15,748 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:15,808 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:15,899 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:15,960 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:16,024 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:16,082 - WARNING - [OFFICIAL] INVALID SQUAT - Form Score: 0.0% (Below 60.0%)
+2025-09-25 00:23:16,086 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:16,150 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:16,210 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:16,301 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:16,364 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:16,421 - INFO - [OFFICIAL] SQUAT DOWN detected - Angle: 0.0°, Form: 0.0%
+2025-09-25 00:23:16,424 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:16,484 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:16,546 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:16,606 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:16,699 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:16,757 - WARNING - [OFFICIAL] INVALID SQUAT - Form Score: 0.0% (Below 60.0%)
+2025-09-25 00:23:16,757 - INFO - [OFFICIAL] SQUAT DEBUG - Angle: 180.0°, State: up, Form: 0.0%, Visibility: 0.00
+2025-09-25 00:23:16,760 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:16,823 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:16,883 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:16,943 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:17,003 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:17,097 - INFO - [OFFICIAL] SQUAT DOWN detected - Angle: 0.0°, Form: 0.0%
+2025-09-25 00:23:17,100 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:17,161 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:17,223 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:17,283 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:17,347 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:17,407 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:17,502 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:17,561 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:17,624 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:17,688 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:17,750 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:17,820 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:17,898 - WARNING - [OFFICIAL] INVALID SQUAT - Form Score: 0.0% (Below 60.0%)
+2025-09-25 00:23:17,902 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:17,963 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:18,023 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:18,082 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:18,144 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:18,201 - INFO - [OFFICIAL] SQUAT DOWN detected - Angle: 0.0°, Form: 0.0%
+2025-09-25 00:23:18,203 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:18,300 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:18,359 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:18,423 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:18,484 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:18,544 - WARNING - [OFFICIAL] INVALID SQUAT - Form Score: 0.0% (Below 60.0%)
+2025-09-25 00:23:18,547 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:18,611 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:18,703 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:18,763 - INFO - [OFFICIAL] SQUAT DEBUG - Angle: 180.0°, State: up, Form: 0.0%, Visibility: 0.02
+2025-09-25 00:23:18,767 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:18,827 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:18,887 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:18,949 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:19,009 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:19,100 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:19,160 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:19,223 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:19,282 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:19,347 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:19,406 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:19,502 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:19,563 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:19,626 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:19,687 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:19,751 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:19,811 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:19,899 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:19,957 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:20,019 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:20,079 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:20,140 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:20,201 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:20,302 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:20,365 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:20,434 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:20,497 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:20,560 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:20,620 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:20,701 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:20,762 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:20,821 - INFO - [OFFICIAL] SQUAT DEBUG - Angle: 174.0°, State: up, Form: 0.0%, Visibility: 0.01
+2025-09-25 00:23:20,837 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:20,899 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:20,960 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:21,021 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:21,109 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:21,170 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:21,231 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:21,291 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:21,357 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:21,417 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:21,500 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:21,559 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:21,623 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:21,682 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:21,743 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:21,807 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:21,903 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:21,964 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:22,025 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:22,086 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:22,147 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:22,206 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:22,301 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:22,360 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:22,423 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:22,482 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:22,542 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:22,601 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:22,702 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:22,766 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:22,823 - INFO - [OFFICIAL] SQUAT DEBUG - Angle: 180.0°, State: up, Form: 0.0%, Visibility: 0.06
+2025-09-25 00:23:22,825 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:22,886 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:22,949 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:23,010 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:23,099 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:23,158 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:23,218 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:23,278 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:23,338 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:23,398 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:23,500 - INFO - [OFFICIAL] SQUAT DOWN detected - Angle: 0.0°, Form: 0.0%
+2025-09-25 00:23:23,503 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:23,563 - INFO - [OFFICIAL] SQUAT minimum test duration completed
+2025-09-25 00:23:23,625 - INFO - [OFFICIAL] FINAL SQUAT REPORT: athlete_reports\squats_report_ATH_1758739920_20250925_002323.json
+2025-09-25 00:23:23,937 - INFO - [OFFICIAL] SQUAT TEST SESSION ENDED
+2025-09-25 00:23:39,247 - INFO - [OFFICIAL] MEDIAPIPE INITIALIZATION - SUCCESS
+2025-09-25 00:23:52,567 - INFO - [OFFICIAL] SYSTEM CHECK - MediaPipe: 0.10.21, OpenCV: 4.8.0
+2025-09-25 00:23:54,123 - INFO - [OFFICIAL] SYSTEM INTEGRITY - PASSED
+2025-09-25 00:23:54,124 - INFO - [OFFICIAL] STARTING PUSHUP TEST - Athlete: Test Athlete
+2025-09-25 00:23:59,342 - INFO - [OFFICIAL] CAMERA INITIALIZED - 1920x1080
+2025-09-25 00:23:59,342 - INFO - [OFFICIAL] PUSHUP LOGGING INITIALIZED: official_test_logs\pushups_test_ATH_1758740030_20250925_002359.csv
+2025-09-25 00:24:20,331 - WARNING - [OFFICIAL] INVALID PUSHUP - Form Score: 59.7% (Below 70.0%)
+2025-09-25 00:24:24,804 - WARNING - [OFFICIAL] INVALID PUSHUP - Form Score: 0.0% (Below 70.0%)
+2025-09-25 00:24:26,633 - INFO - [OFFICIAL] FINAL PUSHUP REPORT: athlete_reports\pushups_report_ATH_1758740030_20250925_002426.json
+2025-09-25 00:24:26,940 - INFO - [OFFICIAL] PUSHUP TEST SESSION ENDED

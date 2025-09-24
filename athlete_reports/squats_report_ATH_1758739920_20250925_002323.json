@@ -1,0 +1,40 @@
+{
+  "test_metadata": {
+    "session_id": "9eb0c91f-5a7a-44ad-8b17-a35aba0dbbc5",
+    "athlete_profile": {
+      "athlete_id": "ATH_1758739920",
+      "name": "Test Athlete",
+      "age": 25,
+      "gender": "M",
+      "weight_kg": 70.0,
+      "height_cm": 170.0,
+      "sport_category": "General",
+      "test_date": "2025-09-25",
+      "tester_id": "TESTER_001",
+      "facility": "Government Testing Center"
+    },
+    "exercise_type": "squats",
+    "test_date": "2025-09-25T00:23:23.623816",
+    "test_duration_minutes": 1.2434994180997212,
+    "emergency_stop": false
+  },
+  "performance_results": {
+    "squats": {
+      "total_count": 42,
+      "valid_reps": 0,
+      "invalid_reps": 42,
+      "average_form_score": 0.0,
+      "best_form_score": 0.0,
+      "worst_form_score": 0.0,
+      "total_duration": 0.0,
+      "average_rep_time": 1.054459429922558,
+      "calories_burned": 0.0,
+      "power_output": 0.0,
+      "consistency_score": 100
+    }
+  },
+  "official_certification": {
+    "certified_by": "Government Testing System v3.0",
+    "certification_hash": "8046956b2880d11a8511695cacb93168c1558857ea818b1bbbaeaec61b37acd6"
+  }
+}

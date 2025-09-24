@@ -1,0 +1,40 @@
+{
+  "test_metadata": {
+    "session_id": "40d7331e-1682-46d8-9eed-2d6dfd1e0c10",
+    "athlete_profile": {
+      "athlete_id": "7",
+      "name": "Siddhesh Chaudhari",
+      "age": 18,
+      "gender": "M",
+      "weight_kg": 65.0,
+      "height_cm": 175.0,
+      "sport_category": "Archer",
+      "test_date": "2025-09-25",
+      "tester_id": "67",
+      "facility": "on"
+    },
+    "exercise_type": "pushups",
+    "test_date": "2025-09-25T00:21:35.107673",
+    "test_duration_minutes": 0.8273580074310303,
+    "emergency_stop": false
+  },
+  "performance_results": {
+    "pushups": {
+      "total_count": 5,
+      "valid_reps": 0,
+      "invalid_reps": 5,
+      "average_form_score": 34.946000000000005,
+      "best_form_score": 59.01,
+      "worst_form_score": 0.0,
+      "total_duration": 0.0,
+      "average_rep_time": 1.7727065563201905,
+      "calories_burned": 0.0,
+      "power_output": 0.0,
+      "consistency_score": 42.92373719312029
+    }
+  },
+  "official_certification": {
+    "certified_by": "Government Testing System v3.0",
+    "certification_hash": "98b3bcfe954cdbc3e8f47d9402a899b708824c0ab3710bcb7082b115d62d331f"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "session_start": 1758738626.6457307,
+  "duration": 24.478888750076294,
+  "pushups": 3,
+  "squats": 9,
+  "jumps": 0,
+  "pushup_stats": {
+    "count": 0,
+    "total_time": 0.0,
+    "avg_duration": 0.0,
+    "best_form_score": 0.0,
+    "calories_burned": 0.0
+  },
+  "squat_stats": {
+    "count": 0,
+    "total_time": 0.0,
+    "avg_duration": 0.0,
+    "best_form_score": 0.0,
+    "calories_burned": 0.0
+  },
+  "jump_stats": {
+    "count": 0,
+    "total_time": 0.0,
+    "avg_duration": 0.0,
+    "best_form_score": 0.0,
+    "calories_burned": 0.0
+  },
+  "data_points": 708
+}

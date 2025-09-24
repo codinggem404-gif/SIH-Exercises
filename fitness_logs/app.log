@@ -1,0 +1,21 @@
+2025-09-25 00:00:21,098 - INFO - MediaPipe initialized successfully
+2025-09-25 00:00:21,098 - INFO - Starting AI Fitness Tracker Pro...
+2025-09-25 00:00:26,644 - INFO - Camera initialized: 1280x720 @ 30fps
+2025-09-25 00:00:26,645 - INFO - Logging initialized: fitness_logs\fitness_session_20250925_000026.csv
+2025-09-25 00:00:51,125 - INFO - Session backup saved: fitness_backups\session_backup_20250925_000051.json
+2025-09-25 00:01:21,190 - INFO - Session backup saved: fitness_backups\session_backup_20250925_000121.json
+2025-09-25 00:01:35,584 - INFO - Received signal 2, shutting down gracefully...
+2025-09-25 00:01:35,878 - INFO - Session backup saved: fitness_backups\session_backup_20250925_000135.json
+2025-09-25 00:01:35,879 - INFO - Session report saved: fitness_logs\session_report_20250925_000135.json
+2025-09-25 00:01:35,880 - INFO - Fitness tracking session ended gracefully
+2025-09-25 00:01:35,919 - INFO - Session backup saved: fitness_backups\session_backup_20250925_000135.json
+2025-09-25 00:01:35,921 - INFO - Session report saved: fitness_logs\session_report_20250925_000135.json
+2025-09-25 00:01:35,921 - INFO - Fitness tracking session ended gracefully
+2025-09-25 00:03:51,433 - INFO - MediaPipe initialized successfully
+2025-09-25 00:03:51,434 - INFO - Starting AI Fitness Tracker Pro...
+2025-09-25 00:03:56,739 - INFO - Camera initialized: 1280x720 @ 30fps
+2025-09-25 00:03:56,740 - INFO - Logging initialized: fitness_logs\fitness_session_20250925_000356.csv
+2025-09-25 00:04:21,451 - INFO - Session backup saved: fitness_backups\session_backup_20250925_000421.json
+2025-09-25 00:04:34,427 - INFO - Session backup saved: fitness_backups\session_backup_20250925_000434.json
+2025-09-25 00:04:34,428 - INFO - Session report saved: fitness_logs\session_report_20250925_000434.json
+2025-09-25 00:04:34,429 - INFO - Fitness tracking session ended gracefully

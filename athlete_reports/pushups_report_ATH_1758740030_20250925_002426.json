@@ -1,0 +1,40 @@
+{
+  "test_metadata": {
+    "session_id": "4f4b0238-7ca0-4b2f-8f68-397b7114f797",
+    "athlete_profile": {
+      "athlete_id": "ATH_1758740030",
+      "name": "Test Athlete",
+      "age": 25,
+      "gender": "M",
+      "weight_kg": 70.0,
+      "height_cm": 170.0,
+      "sport_category": "General",
+      "test_date": "2025-09-25",
+      "tester_id": "TESTER_001",
+      "facility": "Government Testing Center"
+    },
+    "exercise_type": "pushups",
+    "test_date": "2025-09-25T00:24:26.629636",
+    "test_duration_minutes": 0.4547587990760803,
+    "emergency_stop": false
+  },
+  "performance_results": {
+    "pushups": {
+      "total_count": 2,
+      "valid_reps": 0,
+      "invalid_reps": 2,
+      "average_form_score": 29.835,
+      "best_form_score": 59.67,
+      "worst_form_score": 0.0,
+      "total_duration": 0.0,
+      "average_rep_time": 7.527028322219849,
+      "calories_burned": 0.0,
+      "power_output": 0.0,
+      "consistency_score": 40.33
+    }
+  },
+  "official_certification": {
+    "certified_by": "Government Testing System v3.0",
+    "certification_hash": "2b76de2a2c0aca1b6ae0d2a925efc10fe2e60a57bd784bb04ca4af317ec65bfe"
+  }
+}

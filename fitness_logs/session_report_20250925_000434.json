@@ -1,0 +1,34 @@
+{
+  "session_summary": {
+    "duration_minutes": 0.6281310081481933,
+    "total_pushups": 13,
+    "total_squats": 27,
+    "total_jumps": 1,
+    "total_calories": 0.2,
+    "avg_fps": 30.027701502727904,
+    "data_points_collected": 1110
+  },
+  "exercise_stats": {
+    "pushups": {
+      "count": 0,
+      "total_time": 0.0,
+      "avg_duration": 0.0,
+      "best_form_score": 0.0,
+      "calories_burned": 0.0
+    },
+    "squats": {
+      "count": 0,
+      "total_time": 0.0,
+      "avg_duration": 0.0,
+      "best_form_score": 0.0,
+      "calories_burned": 0.0
+    },
+    "jumps": {
+      "count": 0,
+      "total_time": 0.0,
+      "avg_duration": 0.3780377912521368,
+      "best_form_score": 0.3780377912521368,
+      "calories_burned": 0.2
+    }
+  }
+}
